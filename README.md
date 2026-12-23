@@ -426,4 +426,10 @@ Implemented in [`backend/app/services/sales_analytics.py`](backend/app/services/
 
 ## License
 
-No `LICENSE` file is currently included in this repository. All rights remain reserved by the project authors unless and until a formal open-source or proprietary license is added.
+## License
+
+This project is licensed under the **MIT License**.
+
+You are free to use, modify, distribute, and reuse this software in accordance with the terms of the MIT License.
+
+See the [LICENSE](LICENSE) file for details.
